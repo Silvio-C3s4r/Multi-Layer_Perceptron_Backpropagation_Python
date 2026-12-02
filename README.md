@@ -1,0 +1,1 @@
+Implementação e teste do algoritmo Backpropagation em Python, desenvolvendo um Multi-Layer Perceptron (MLP) do zero. Avaliação de desempenho por meio de diferentes configurações e funções de ativação, com posterior comparação dos resultados obtidos com a implementação equivalente disponibilizada pela biblioteca Scikit-Learn.
